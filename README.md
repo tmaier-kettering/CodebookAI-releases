@@ -1,6 +1,6 @@
 # CodebookAI
 
-CodebookAI is a Windows app that helps researchers code text data against a codebook using OpenAI models. You need your own OpenAI API key.
+CodebookAI is a Windows app that helps researchers code text data against a codebook using AI models from OpenAI or Anthropic. You need your own API key from either one.
 
 ## Install
 
